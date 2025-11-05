@@ -48,14 +48,14 @@ export default function Footer() {
                 <span className="font-bold text-primary">S</span>
               </div>
               <div>
-                <h3 className="text-lg font-bold">Saquib Farash</h3>
+                <h3 className="text-lg font-bold">Fahim Bakshi</h3>
                 <div className="text-sm text-base-content/70">Software Engineer </div>
               </div>
             </div>
 
             <div className="flex items-center gap-3 mt-2">
               <a
-                href="https://github.com/saquibfarash24"
+                href="https://github.com/fahimbakshi"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
@@ -65,7 +65,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/saquib-farash-0b9a8a284/"
+                href="https://www.linkedin.com/in/fahim-bakshi-480aaa314/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -110,7 +110,7 @@ export default function Footer() {
                 <FaEnvelope className="mt-1 text-primary" />
                 <div>
                   <div className="font-medium">Email</div>
-                  <a href="mailto:saquibfarash0346@gmail.com" className="text-sm link link-hover">saquibfarash0346@gmail.com</a>
+                  <a href="mailto: bakshifahim6@gmail.com" className="text-sm link link-hover">bakshifahim6@gmail.com</a>
                 </div>
               </li>
 
@@ -118,7 +118,7 @@ export default function Footer() {
                 <FaPhone className="mt-1 text-primary" />
                 <div>
                   <div className="font-medium">Phone</div>
-                  <a href="tel:+91 9767862018" className="text-sm link link-hover">+91 9767862018</a>
+                  <a href="tel:+91 9404109917" className="text-sm link link-hover">+91 9404109917</a>
                 </div>
               </li>
 
@@ -140,11 +140,11 @@ export default function Footer() {
         <div className="divider my-8" />
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-base-content/70">
-          <div>© {new Date().getFullYear()} Saquib Sajid Farash. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Fahim Bakshi. All rights reserved.</div>
           <div className="flex items-center gap-4">
-            <a href="/privacy" className="link link-hover">Privacy</a>
-            <a href="/terms" className="link link-hover">Terms</a>
-            <span className="text-xs text-base-content/50">Made with ❤️</span>
+            {/* <a href="/privacy" className="link link-hover">Privacy</a> */}
+            {/* <a href="/terms" className="link link-hover">Terms</a> */}
+            {/* <span className="text-xs text-base-content/50">Made with ❤️</span> */}
           </div>
         </div>
       </div>

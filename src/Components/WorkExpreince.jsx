@@ -9,7 +9,7 @@ const workExperience = [
     id: 1,
     role: "Software Engineer",
     companyName: "AIZTS INFOTECH PVT LTD",
-    startDate: "Jul 2024",
+    startDate: "Dec 2024",
     endDate: "Present",
     location: "Solapur, Maharashtra",
     tech: ["React.js", "JavaScript", "PostgreSQL", "Prisma ORM", "Node.js", "Express.js"],
@@ -21,21 +21,7 @@ const workExperience = [
     ],
     accent: "from-cyan-400 to-indigo-500",
   },
-  {
-    id: 2,
-    role: "Process Executive",
-    companyName: "NVIDIA",
-    startDate: "Feb 2023",
-    endDate: "Sep 2023",
-    location: "Pune, Maharashtra",
-    tech: ["HTML", "CSS", "JavaScript", "React"],
-    description: [
-      "Worked with AI-based frameworks and contributed to ML solution development.",
-      "Gained experience with autonomous vehicles and system integration.",
-      "Led quality assurance initiatives ensuring optimal system performance.",
-    ],
-    accent: "from-orange-400 to-purple-500",
-  },
+
 ];
 
 const WorkExperienceCard = ({ job, i }) => (

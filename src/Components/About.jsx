@@ -84,7 +84,9 @@ export default function About() {
                 rel="noreferrer"
                 className="btn btn-outline btn-sm"
               >
-                View Resume
+                <button>
+                  View Resume
+                </button>
               </Link>
             </div>
           </div>
@@ -129,7 +131,9 @@ export default function About() {
                 <div>
                   <div className="font-medium">Email</div>
                   <div className="text-xs text-base-content/60">
-                    saquibfarash0346@gmail.com
+                    <a href="mailto: bakshifahim6@gmail.com">
+                  bakshifahim6@gmail.com
+                  </a>
                   </div>
                 </div>
               </div>
@@ -139,11 +143,11 @@ export default function About() {
                 <div>
                   <div className="font-medium">LinkedIn</div>
                   <Link
-                    to="https://www.linkedin.com/in/saquib-farash-0b9a8a284/"
+                    to="https://www.linkedin.com/in/fahim-bakshi-480aaa314/"
                     target="_blank"
                     className="text-xs text-primary inline-flex items-center gap-1"
                   >
-                    linkedin.com/in/saquib-farash <FaExternalLinkAlt className="text-xs" />
+                    linkedin.com/in/fahim-bakshi <FaExternalLinkAlt className="text-xs" />
                   </Link>
                 </div>
               </div>
@@ -153,11 +157,11 @@ export default function About() {
                 <div>
                   <div className="font-medium">GitHub</div>
                   <Link
-                    to="https://github.com/saquibfarash24"
+                    to="https://github.com/fahimbakshi"
                     target="_blank"
                     className="text-xs text-primary"
                   >
-                    github.com/saquibfarash24
+                    github.com/fahimbakshi
                   </Link>
                 </div>
               </div>
@@ -167,7 +171,7 @@ export default function About() {
           <div className="card bg-base-100 shadow-md p-6">
             <h3 className="text-lg font-semibold mb-2">Quick Facts</h3>
             <ul className="text-sm text-base-content/70 space-y-2">
-              <li><strong>Experience:</strong> 1.5 years (Software Engineer)</li>
+              <li><strong>Experience:</strong> 6 month Internship (Software Engineer)</li>
               <li><strong>Location:</strong> Solapur, Maharashtra</li>
               <li><strong>Availability:</strong> Immediate / Notice-based</li>
             </ul>
@@ -187,13 +191,13 @@ export default function About() {
             <div>
               <p className="font-medium">MCA</p>
               <p className="text-xs text-base-content/60">
-                Shivaji University, Kolhapur — 2024
+                Solapur University — 2027
               </p>
             </div>
             <div>
               <p className="font-medium">BCA</p>
               <p className="text-xs text-base-content/60">
-                Solapur University — 2022
+                Solapur University — 2025
               </p>
             </div>
           </div>
@@ -215,7 +219,7 @@ export default function About() {
           I’m open to freelance & full-time opportunities. Reach out and let’s build something great.
         </p>
         <div className="mt-4 flex justify-center gap-3">
-          <a href="mailto:saquibfarash0346@gmail.com" className="btn btn-primary btn-sm">
+          <a href="mailto: bakshifahim6@gmail.com" className="btn btn-primary btn-sm">
             Email Me
           </a>
           <a href="/resume" className="btn btn-outline btn-sm" target="_blank">

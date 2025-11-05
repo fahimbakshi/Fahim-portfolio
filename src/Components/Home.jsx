@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import saquibF from "/s2.png"; // your image in public folder
+import fahimF from "/f1.jpg"; // your image in public folder
 
 const TYPED_WORDS = ["Backend Developer", "Programmer", "Problem Solver"];
 
@@ -73,7 +73,7 @@ export default function Home() {
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-snug">
             Hi, I’m{" "}
             <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-              Saquib
+              Fahim
             </span>
             <br />
             <span className="text-cyan-400">{currentText}</span>
@@ -137,7 +137,7 @@ export default function Home() {
           <div className="relative">
             <div className="absolute inset-0 bg-cyan-400/20 rounded-full blur-2xl" />
             <img
-              src={saquibF}
+              src={fahimF}
               alt="Saqib"
               className="relative w-52 h-52 sm:w-72 sm:h-72 md:w-96 md:h-96 object-cover rounded-full border-4 border-cyan-400 shadow-2xl floaty transition-transform duration-700 hover:scale-105"
             />

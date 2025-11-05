@@ -140,7 +140,7 @@ function Navbar() {
                   alt="Saquib"
                   className="w-28 h-28 rounded-full border-4 border-primary object-cover"
                 />
-                <h3 className="mt-3 text-xl font-bold">Saquib Farash</h3>
+                <h3 className="mt-3 text-xl font-bold">Fahim Bakshi</h3>
                 <p className="text-sm text-base-content/70">
                   Backend Developer • PERN Stack
                 </p>
@@ -154,10 +154,10 @@ function Navbar() {
                   </h4>
                   <ul className="mt-1 space-y-1">
                     <li>
-                      <strong>MCA</strong> — Shivaji University, Kolhapur (2024)
+                      <strong>MCA</strong> — Solapur University, Solapur (2027)
                     </li>
                     <li>
-                      <strong>BCA</strong> — Solapur University (2022)
+                      <strong>BCA</strong> — Solapur University (2025)
                     </li>
                   </ul>
                 </div>

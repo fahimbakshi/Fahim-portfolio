@@ -130,7 +130,7 @@ function Navbar() {
           <div className="flex-1">
             <div className="flex items-center gap-3">
               <img
-                src="/s2.png"
+                src="/f1.jpg"
                 alt="Profile"
                 className="h-10 w-10 rounded-full object-cover border-2 border-primary"
               />
@@ -140,7 +140,7 @@ function Navbar() {
                 className="flex items-center gap-1 group"
               >
                 <span className="text-lg md:text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-500 to-cyan-800">
-                  SAQUIB<span className="text-primary">.</span>
+                  FAHIM<span className="text-primary">.</span>
                 </span>
                 <p className="hidden md:inline-block text-sm text-base-content/70 ml-2 group-hover:text-cyan-500 transition-colors">
                   Backend Developer | PERN Stack | Software Engineer
@@ -212,7 +212,7 @@ function Navbar() {
             <div className="flex items-center gap-3">
               <FaReact className="text-3xl text-blue-500" />
               <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600">
-                SAQUIB.
+                FAHIM.
               </span>
             </div>
             <button

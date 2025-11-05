@@ -227,7 +227,7 @@ export default function Contact() {
                   <FaEnvelope className="mt-1 text-primary" />
                   <div>
                     <div className="font-medium text-base-content">Email</div>
-                    <div className="text-xs text-base-content/70">saquibfarash0346@gmail.com</div>
+                    <div className="text-xs text-base-content/70">bakshifahim6@gmail.com</div>
                   </div>
                 </li>
 
@@ -235,7 +235,7 @@ export default function Contact() {
                   <FaPhone className="mt-1 text-primary" />
                   <div>
                     <div className="font-medium text-base-content">Phone</div>
-                    <div className="text-xs text-base-content/70">+91 9767862018 </div>
+                    <div className="text-xs text-base-content/70">+91 9404109917 </div>
                   </div>
                 </li>
 
@@ -253,10 +253,10 @@ export default function Contact() {
               <div>
                 <h4 className="text-sm font-medium mb-2 text-base-content">Find me on</h4>
                 <div className="flex items-center gap-3">
-                  <a href="https://github.com/saquibfarash24" target="_blank" rel="noreferrer" className="btn btn-ghost btn-circle">
+                  <a href="https://github.com/fahimbakshi" target="_blank" rel="noreferrer" className="btn btn-ghost btn-circle">
                     <FaGithub />
                   </a>
-                  <a href="https://www.linkedin.com/in/saquib-farash-0b9a8a284/" target="_blank" rel="noreferrer" className="btn btn-ghost btn-circle">
+                  <a href="https://www.linkedin.com/in/fahim-bakshi-480aaa314/" target="_blank" rel="noreferrer" className="btn btn-ghost btn-circle">
                     <FaLinkedin />
                   </a>
                 </div>
@@ -270,7 +270,7 @@ export default function Contact() {
 
               <div className="mt-4">
                 <a
-                  href="mailto:saquibfarash0346@gmail.com"
+                  href="mailto:bakshifahim6@gmail.com"
                   className="btn btn-primary btn-sm w-full"
                 >
                   <FaEnvelope /> Email Me
